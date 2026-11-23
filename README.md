@@ -253,3 +253,8 @@ Homenaje cultural no oficial y sin fines comerciales. Las fuentes y los crédito
 Unofficial, non-commercial cultural tribute. Detailed sources and credits appear at the end of both editions. Game graphics, screenshots, magazine pages, maps, audio, trademarks, and other third-party materials remain the property of their respective rights holders and are not covered by a repository-wide license.
 
 Consulta / See [RIGHTS.md](RIGHTS.md).
+
+
+## Más proyectos / More projects
+
+Para ver más proyectos míos, visita [Software Workshop](https://andresdelcampo.github.io/software-showcase/). For more of my projects, visit [Software Workshop](https://andresdelcampo.github.io/software-showcase/).
