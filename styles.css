@@ -2152,7 +2152,7 @@ html[data-platform="pcw"] .object-sprite {
 .exhibition-feature img { display: block; width: 100%; height: auto; }
 .exhibition-feature figcaption { padding: .65rem .35rem .15rem; color: var(--ink-soft); font: 700 .61rem/1.35 var(--mono); text-transform: uppercase; letter-spacing: .04em; }
 
-.legacy-timeline { position: relative; display: grid; grid-template-columns: repeat(6, 1fr); gap: 1rem; margin-top: 3rem; }
+.legacy-timeline { --legacy-gap: 1rem; position: relative; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: var(--legacy-gap); margin-top: 3rem; }
 .legacy-timeline::before { content: ""; position: absolute; left: 0; right: 0; top: 2.1rem; height: 2px; background: var(--ink); }
 .legacy-event { position: relative; padding-top: 4.2rem; }
 .legacy-event::before { content: ""; position: absolute; left: 0; top: 1.65rem; width: .9rem; aspect-ratio: 1; border-radius: 50%; background: var(--red); box-shadow: 0 0 0 5px var(--paper-light); }
@@ -2571,10 +2571,11 @@ html[data-platform="pcw"] .gate-title-art { background-image: url("assets/platfo
   .graphics-trace div:nth-child(3)::after { display: none; }
   .room-trace-head, .room-trace-body { grid-template-columns: 1fr; }
   .tech-node:nth-child(3)::after { display: none; }
-  .legacy-timeline { grid-template-columns: repeat(3, 1fr); }
+  .legacy-timeline { grid-auto-flow: row; grid-template-columns: minmax(0, 1fr); }
   .legacy-timeline::before { display: none; }
-  .legacy-event { padding-top: 2rem; }
-  .legacy-event::before { top: .45rem; }
+  .legacy-event { padding: 0 0 0 1.65rem; }
+  .legacy-event::before { top: .3rem; z-index: 1; }
+  .legacy-event:not(:last-child)::after { content: ""; position: absolute; left: calc(.45rem - 1px); top: .75rem; bottom: calc(-1 * var(--legacy-gap) - .75rem); width: 2px; background: var(--ink); }
   .preservation-lineage { grid-template-columns: 1fr; }
   .preservation-lineage-header { position: static; }
   .parchment-experience { grid-template-columns: 1fr; }
@@ -2687,7 +2688,6 @@ html[data-platform="pcw"] .gate-title-art { background-image: url("assets/platfo
   .room-trace-controls output { grid-column: 2; grid-row: 3; }
   .room-trace-controls [data-trace-next] { grid-column: 3; grid-row: 3; }
   .tech-node::after { display: none; }
-  .legacy-timeline { grid-template-columns: 1fr 1fr; }
   .preservation-lineage { padding: 1.5rem; }
   .reader-letter::before { right: 1rem; top: 7.4rem; }
   .reader-letter-header { align-items: flex-start; flex-direction: column; gap: .8rem; }
@@ -2721,7 +2721,7 @@ html[data-platform="pcw"] .gate-title-art { background-image: url("assets/platfo
   .character-button { min-height: 7.2rem; padding: .8rem 4.7rem .8rem .8rem; }
   .character-button img { width: 5rem; max-height: 7rem; }
   .character-button b { font-size: 1.05rem; }
-  .object-grid, .audio-console, .press-grid, .foreign-press-grid, .legacy-timeline, .gate-options { grid-template-columns: 1fr; }
+  .object-grid, .audio-console, .press-grid, .foreign-press-grid, .gate-options { grid-template-columns: 1fr; }
   .audio-platform-heading { grid-template-columns: 1fr; gap: .8rem; }
   .audio-grid { grid-template-columns: 1fr; }
   .audio-grid--pc .audio-button--feature { grid-column: auto; min-height: 380px; aspect-ratio: auto; }
