@@ -246,7 +246,7 @@ No project installation, build step, database, or external service is required.
 
 **Autor / Author:** Andrés del Campo Novales · con GPT 5.6 y 6 / with GPT 5.6 and 6
 
-**Revisión técnica — versión previa (5 sept. 2026) / Technical review — prior version (Sept. 5, 2026):** Rafael Corrales Pulido · Manuel Pazos · Jesús Martínez del Vas · José Manuel Braña Álvarez
+**Revisión técnica / Technical review:** Rafael Corrales Pulido · Manuel Pazos · Jesús Martínez del Vas · José Manuel Braña Álvarez
 
 Homenaje cultural no oficial y sin fines comerciales. Las fuentes y los créditos detallados figuran al final de ambas ediciones. Los gráficos del juego, capturas, páginas de revista, mapas, audio, marcas y demás materiales de terceros pertenecen a sus respectivos titulares y no quedan sometidos a una licencia general del repositorio.
 
