@@ -104,14 +104,14 @@
         <div><small>01</small><b>Posición</b><span>La posición de la cámara indica qué estancia debe mostrar el juego.</span></div>
         <div><small>02</small><b>Estancia</b><span>Su descripción contiene una breve lista de piezas arquitectónicas.</span></div>
         <div><small>03</small><b>Bloques</b><span>Cada pieza se dibuja siguiendo unas instrucciones que combinan teselas.</span></div>
-        <div><small>04</small><b>Teselas</b><span>Son pequeños dibujos de 16 × 8 píxeles que forman la arquitectura.</span></div>
+        <div><small>04</small><b>Teselas</b><span>Estos pequeños dibujos forman la arquitectura de la abadía.</span></div>
         <div><small>05</small><b>Pantalla</b><span>Las capas, las máscaras y los colores producen la imagen final.</span></div>
       </div>
       <div class="graphics-explorer reveal" data-graphics-explorer>
         <div class="graphics-explorer-bar"><p data-graphics-edition>Amstrad CPC · paleta diurna</p><div class="graphics-light-switch" role="group" aria-label="Iluminación de los gráficos"><button class="is-active" type="button" data-graphics-light="day" aria-pressed="true">Día</button><button type="button" data-graphics-light="night" aria-pressed="false">Noche</button></div></div>
         <div class="graphics-story">
           <section class="graphics-story-step graphics-story-step--tiles">
-            <div class="graphics-story-copy"><span>Piezas básicas</span><h3>256 teselas de 16 × 8 píxeles</h3><p>Los detalles de piedra, madera, suelo, bordes y sombras se guardan en estas piezas gráficas. Las recetas combinan varias teselas para formar un elemento arquitectónico completo.</p></div>
+            <div class="graphics-story-copy"><span>Piezas básicas</span><h3>256 teselas</h3><p>Cada tesela mide 16 × 8 píxeles (32 × 8 en PCW). Los detalles de piedra, madera, suelo, bordes y sombras se guardan en estas piezas gráficas. Las recetas combinan varias teselas para formar un elemento arquitectónico completo.</p></div>
             <figure class="graphics-plate graphics-tile-plate"><button type="button" data-graphics-kind="tiles" data-lightbox="../assets/programming/graphics/cpc/day/tile-atlas.png" data-alt="Atlas de 256 teselas · Amstrad CPC · paleta diurna" data-caption="Atlas de 256 teselas · Amstrad CPC · paleta diurna"><img src="../assets/programming/graphics/cpc/day/tile-atlas.png" alt="Atlas de 256 teselas · Amstrad CPC · paleta diurna" loading="lazy"></button><figcaption>El vocabulario completo · pulsa para ampliar</figcaption></figure>
           </section>
           <div class="graphics-story-arrow" aria-hidden="true"><span>las recetas combinan las teselas</span></div>
@@ -181,7 +181,7 @@
         <p class="chapter-intro">El código fuente original no se conservó. Años de ingeniería inversa permitieron describir el Z80 línea a línea y crear implementaciones equivalentes en lenguajes modernos.</p>
       </div>
       <div class="tech-diagram reveal">
-        <article class="tech-node"><small>01</small><h3>Rejilla y altura</h3><p>Cada personaje ocupa una casilla y un nivel de altura. Al llegar a una escalera o a un desnivel, el programa decide si debe subir, bajar o avanzar.</p></article>
+        <article class="tech-node"><small>01</small><h3>Rejilla y altura</h3><p>Cada personaje ocupa cuatro casillas en llano y una en un desnivel. Al llegar a una escalera o a un desnivel, el programa decide si debe subir, bajar o avanzar.</p></article>
         <article class="tech-node"><small>02</small><h3>Puertas y objetos</h3><p>Las llaves modifican la tabla de conexiones. El buscador de rutas sabe a qué habitaciones puede entrar cada personaje.</p></article>
         <article class="tech-node"><small>03</small><h3>Estados</h3><p>Cada monje funciona como una pequeña máquina de estados: puede trabajar, advertir, seguir, denunciar, dormir o morir.</p></article>
         <article class="tech-node"><small>04</small><h3>Rutas</h3><p>Los personajes calculan trayectos a puntos predefinidos. Adso añade prioridades laterales para no bloquear a Guillermo.</p></article>

@@ -949,6 +949,7 @@ html[data-platform="pcw"] .case-edition img { object-fit: fill; }
 .character-panel .role { color: var(--gold); font: 700 .7rem/1 var(--mono); text-transform: uppercase; letter-spacing: .12em; }
 .character-panel h3 { margin: .65rem 0 1rem; font: 400 clamp(3rem, 6vw, 5.5rem)/.86 var(--display); letter-spacing: -.05em; }
 .character-panel blockquote { margin: 1.7rem 0; padding-left: 1.2rem; border-left: 3px solid var(--red-bright); color: var(--gold); font: 400 .92rem/1.65 var(--game-dialogue); letter-spacing: .025em; text-transform: uppercase; }
+.character-panel .quote-speaker { display: block; margin-top: .5rem; color: rgba(255,255,255,.72); font: 400 .8rem/1.5 var(--mono); letter-spacing: normal; text-transform: none; }
 .stat-line { display: grid; grid-template-columns: 7rem 1fr; gap: 1rem; padding: .6rem 0; border-top: 1px solid rgba(255,255,255,.12); font-size: .9rem; }
 .stat-line b { color: rgba(255,255,255,.55); font: 700 .65rem/1.5 var(--mono); text-transform: uppercase; }
 
